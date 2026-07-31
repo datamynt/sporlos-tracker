@@ -3,3 +3,11 @@ IN_FLIGHT.md
 *_RESEARCH*.md
 .gemini/
 .claude/
+
+# --- interne agent-/dev-filer: aldri i git (public repo) ---
+AGENTS.md
+ORCHESTRATION.md
+RUNBOOK*.md
+CONVERGENCE*.md
+*.privat.md
+.geminirules
